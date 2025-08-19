@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChainGuard Sentinel | Blockchain AI Security for ICP dApps</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Replace embedded style with external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blockchain-bg"></div>
+    
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo" id="homeLink">
+              <div class="logo-icon">
+                  <i class="fas fa-shield-alt"></i>
+              </div>
+              <div class="logo-text">ChainGuard Sentinel</div>
+          </div>
+          <nav class="nav-links">
+              <a href="#" id="blockchainLink">Blockchain</a>
+              <a href="#" id="processLink">Process</a>
+              <a href="#" id="featuresLink">Features</a>
+              <a href="#" id="pricingLink">Pricing</a>
+              <a href="#" id="demoLink">Demo</a>
+              <a href="#" id="scanLink">Scan dApps <span id="notificationBadge" class="notification-badge">3</span></a>
+          </nav>
+          <div class="auth-buttons">
+              <a href="#" class="auth-btn signin-btn" id="signinLink">Sign In</a>
+              <a href="#" class="auth-btn signup-btn" id="signupLink">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Notification Center -->
+    <div class="notification-center" id="notificationCenter"></div>
+
+    <!-- Pages -->
+    <main>
+        <!-- Home Page -->
+        <div id="homePage" class="page active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-grid">
+                        <div class="hero-content">
+                            <div class="hero-tagline">
+                                <i class="fas fa-link"></i> Blockchain-Powered Security
+                            </div>
+                            <h1>AI Defense for ICP dApps</h1>
+                            <p>ChainGuard Sentinel is a decentralized, ML-driven security agent that leverages blockchain technology to continuously monitor ICP dApps for vulnerabilities and attacks. Predict threats before execution and autonomously deploy countermeasures on the blockchain.</p>
+                            <div class="cta-buttons">
+                                <a href="#" class="btn btn-primary" id="viewPricingBtn">View Pricing Plans</a>
+                                <a href="#" class="btn btn-secondary" id="viewDemoBtn">View Demo</a>
+                            </div>
+                        </div>
+                        <div class="hero-visual">
+                            <div class="blockchain-container">
+                                <div class="blockchain-chain"></div>
+                                <div class="blockchain-chain"></div>
+                                <div class="blockchain-chain"></div>
+                                <div class="blockchain-chain"></div>
+                                
+                                <div class="block block-1">
+                                    <div class="block-icon"><i class="fas fa-brain"></i></div>
+                                    <div class="block-title">AI Threat Prediction</div>
+                                </div>
+                                <div class="block block-2">
+                                    <div class="block-icon"><i class="fas fa-link"></i></div>
+                                    <div class="block-title">Decentralized Network</div>
+                                </div>
+                                <div class="block block-3">
+                                    <div class="block-icon"><i class="fas fa-lock"></i></div>
+                                    <div class="block-title">Smart Contract Defense</div>
+                                </div>
+                                <div class="block block-4">
+                                    <div class="block-icon"><i class="fab fa-ethereum"></i></div>
+                                    <div class="block-title">ICP Blockchain</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Blockchain Section -->
+            <section id="blockchain" class="section blockchain-features-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Blockchain Security Advantages</h2>
+                    </div>
+                    <div class="blockchain-features">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-unlock-alt"></i>
+                            </div>
+                            <h3>Decentralized Protection</h3>
+                            <p>Security operations distributed across the blockchain network, eliminating single points of failure and preventing centralized control vulnerabilities.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-fingerprint"></i>
+                            </div>
+                            <h3>Immutable Security Logs</h3>
+                            <p>All security events and countermeasures are permanently recorded on the blockchain, creating tamper-proof audit trails for compliance and forensics.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3>Real-Time Response</h3>
+                            <p>Automated security protocols execute instantly on the blockchain when threats are detected, reducing response time from minutes to milliseconds.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>AI Consensus Validation</h3>
+                            <p>Machine learning models across nodes reach consensus on threat identification, minimizing false positives and ensuring accurate detection.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Blockchain Process Section -->
+            <section id="process" class="section blockchain-process-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>How Our Blockchain Security Works</h2>
+                    </div>
+                    <div class="process-container">
+                        <div class="process-steps">
+                            <div class="process-step">
+                                <div class="step-number">1</div>
+                                <div class="step-icon"><i class="fas fa-search"></i></div>
+                                <h3>Continuous Monitoring</h3>
+                                <p>Decentralized nodes monitor ICP dApp transactions and smart contracts in real-time across the blockchain network.</p>
+                            </div>
+                            
+                            <div class="process-step">
+                                <div class="step-number">2</div>
+                                <div class="step-icon"><i class="fas fa-brain"></i></div>
+                                <h3>AI Threat Analysis</h3>
+                                <p>Machine learning algorithms analyze patterns to predict vulnerabilities and potential attacks before they occur.</p>
+                            </div>
+                            
+                            <div class="process-step">
+                                <div class="step-number">3</div>
+                                <div class="step-icon"><i class="fas fa-shield-alt"></i></div>
+                                <h3>Consensus Verification</h3>
+                                <p>Potential threats are verified through decentralized consensus before any action is taken, ensuring accuracy.</p>
+                            </div>
+                            
+                            <div class="process-step">
+                                <div class="step-number">4</div>
+                                <div class="step-icon"><i class="fas fa-bolt"></i></div>
+                                <h3>Automated Defense</h3>
+                                <p>Smart contracts automatically execute countermeasures such as freezing suspicious transactions or patching vulnerabilities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section id="features" class="section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Advanced Security Features</h2>
+                    </div>
+                    <div class="blockchain-features">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>AI-Powered Threat Prediction</h3>
+                            <p>Machine learning models trained on historical attack patterns identify threats before they execute with 99.7% accuracy.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3>Real-Time Countermeasures</h3>
+                            <p>Automatically deploy defenses like canister freezing and transaction blocking in under 1 second from detection.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h3>Decentralized Architecture</h3>
+                            <p>Fully distributed security network leveraging ICP's reverse gas model with no single point of failure.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-code-branch"></i>
+                            </div>
+                            <h3>Smart Contract Auto-Patching</h3>
+                            <p>AI-generated vulnerability fixes proposed to DAOs for governance approval, reducing remediation time.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Section -->
+            <section id="pricing" class="section pricing-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Subscription Plans</h2>
+                        <p style="color: #a3c5e0; max-width: 800px; margin: 20px auto 0; font-size: 1.1rem;">Choose the perfect plan for your security needs. All plans include our advanced blockchain-powered threat detection and automated response system.</p>
+                    </div>
+                    <div class="plans-container">
+                        <!-- Basic Plan -->
+                        <div class="plan-card" data-plan="basic">
+                            <div class="plan-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <h3 class="plan-name">Basic</h3>
+                            <div class="plan-price">₹699 <span>/month</span></div>
+                            <ul class="plan-features">
+                                <li><i class="fas fa-check"></i> Single dApp Protection</li>
+                                <li><i class="fas fa-check"></i> Real-time Threat Monitoring</li>
+                                <li><i class="fas fa-check"></i> Basic AI Threat Detection</li>
+                                <li><i class="fas fa-check"></i> Email Alerts</li>
+                                <li><i class="fas fa-check"></i> Daily Security Reports</li>
+                            </ul>
+                            <button class="plan-btn">Get Started</button>
+                            <div class="plan-description">
+                                Perfect for individual developers or small projects needing essential protection.
+                            </div>
+                        </div>
+                        
+                        <!-- Professional Plan -->
+                        <div class="plan-card popular popular-plan" data-plan="professional">
+                            <div class="plan-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3 class="plan-name">Professional</h3>
+                            <div class="plan-price">₹1,999 <span>/3 months</span></div>
+                            <ul class="plan-features">
+                                <li><i class="fas fa-check"></i> Up to 3 dApps Protection</li>
+                                <li><i class="fas fa-check"></i> Advanced AI Threat Detection</li>
+                                <li><i class="fas fa-check"></i> Real-time Countermeasures</li>
+                                <li><i class="fas fa-check"></i> SMS & Email Alerts</li>
+                                <li><i class="fas fa-check"></i> Weekly Security Audits</li>
+                                <li><i class="fas fa-check"></i> Priority Support</li>
+                            </ul>
+                            <button class="plan-btn">Get Started</button>
+                            <div class="plan-description">
+                                Ideal for growing projects and small businesses requiring comprehensive security.
+                            </div>
+                        </div>
+                        
+                        <!-- Business Plan -->
+                        <div class="plan-card" data-plan="business">
+                            <div class="plan-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3 class="plan-name">Business</h3>
+                            <div class="plan-price">₹3,899 <span>/6 months</span></div>
+                            <ul class="plan-features">
+                                <li><i class="fas fa-check"></i> Up to 10 dApps Protection</li>
+                                <li><i class="fas fa-check"></i> Enterprise AI Threat Detection</li>
+                                <li><i class="fas fa-check"></i> Automated Vulnerability Patching</li>
+                                <li><i class="fas fa-check"></i> 24/7 Monitoring & Alerts</li>
+                                <li><i class="fas fa-check"></i> Daily Security Reports</li>
+                                <li><i class="fas fa-check"></i> Dedicated Account Manager</li>
+                            </ul>
+                            <button class="plan-btn">Get Started</button>
+                            <div class="plan-description">
+                                For established businesses with multiple dApps needing enterprise-grade security.
+                            </div>
+                        </div>
+                        
+                        <!-- Enterprise Plan -->
+                        <div class="plan-card" data-plan="enterprise">
+                            <div class="plan-icon">
+                                <i class="fas fa-chess-king"></i>
+                            </div>
+                            <h3 class="plan-name">Enterprise</h3>
+                            <div class="plan-price">₹7,699 <span>/year</span></div>
+                            <ul class="plan-features">
+                                <li><i class="fas fa-check"></i> Unlimited dApps Protection</li>
+                                <li><i class="fas fa-check"></i> Premium AI Threat Detection</li>
+                                <li><i class="fas fa-check"></i> Custom Security Protocols</li>
+                                <li><i class="fas fa-check"></i> Blockchain Forensics</li>
+                                <li><i class="fas fa-check"></i> 24/7 Premium Support</li>
+                                <li><i class="fas fa-check"></i> Security Compliance Reporting</li>
+                            </ul>
+                            <button class="plan-btn">Get Started</button>
+                            <div class="plan-description">
+                                Comprehensive solution for enterprises with complex security requirements.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Demo Section -->
+            <section id="demo" class="section demo-section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Blockchain Security Dashboard</h2>
+                    </div>
+                    <div class="demo-container">
+                        <p style="margin-bottom: 30px; color: #c2e4ff; max-width: 700px; margin-left: auto; margin-right: auto;">
+                            Experience ChainGuard Sentinel in action. Our live demo shows blockchain-based threat detection and automated response capabilities protecting a simulated ICP DeFi application.
+                        </p>
+                        <div class="dashboard">
+                            <div class="dashboard-header">
+                                <div class="dashboard-title">ICP Blockchain Security Monitor</div>
+                                <div class="dashboard-stats">
+                                    <div class="stat secure"><i class="fas fa-check-circle"></i> 8 dApps Secured</div>
+                                    <div class="stat threat"><i class="fas fa-exclamation-triangle"></i> <span id="activeThreats">2</span> Active Threats</div>
+                                </div>
+                            </div>
+                            <div class="dashboard-content">
+                                <div class="activity-panel">
+                                    <div class="activity-item">
+                                        <div class="activity-icon"><i class="fas fa-link"></i></div>
+                                        <div class="activity-info">
+                                            <div class="activity-title">New block added to security chain</div>
+                                            <div class="activity-time">Just now</div>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item activity-threat">
+                                        <div class="activity-icon"><i class="fas fa-bolt"></i></div>
+                                        <div class="activity-info">
+                                            <div class="activity-title">Reentrancy attack detected on DeFi contract</div>
+                                            <div class="activity-time">30 seconds ago</div>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon"><i class="fas fa-shield-alt"></i></div>
+                                        <div class="activity-info">
+                                            <div class="activity-title">Countermeasure deployed: Contract frozen</div>
+                                            <div class="activity-time">45 seconds ago</div>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon"><i class="fas fa-code"></i></div>
+                                        <div class="activity-info">
+                                            <div class="activity-title">Security patch deployed via smart contract</div>
+                                            <div class="activity-time">1 minute ago</div>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon"><i class="fas fa-network-wired"></i></div>
+                                        <div class="activity-info">
+                                            <div class="activity-title">Consensus reached across 12 nodes</div>
+                                            <div class="activity-time">2 minutes ago</div>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-icon"><i class="fas fa-database"></i></div>
+                                        <div class="activity-info">
+                                            <div class="activity-title">Security event recorded on blockchain</div>
+                                            <div class="activity-time">5 minutes ago</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="visualization">
+                                    <div class="graph">
+                                        <div class="graph-title">Threat Detection Timeline (Last 24h)</div>
+                                        <div class="graph-placeholder">
+                                            <div class="graph-line"></div>
+                                        </div>
+                                    </div>
+                                    <div class="graph">
+                                        <div class="graph-title">Blockchain Node Consensus</div>
+                                        <div class="graph-placeholder" style="display: flex; align-items: flex-end; justify-content: space-around; padding: 0 20px;">
+                                            <div style="width: 30px; background: var(--accent); height: 80%;"></div>
+                                            <div style="width: 30px; background: var(--accent); height: 65%;"></div>
+                                            <div style="width: 30px; background: var(--accent); height: 90%;"></div>
+                                            <div style="width: 30px; background: var(--accent); height: 75%;"></div>
+                                            <div style="width: 30px; background: var(--accent); height: 85%;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="margin-top: 20px;" id="simulateAttackBtn">
+                            <i class="fas fa-play-circle"></i> Simulate Blockchain Attack
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <!-- Scan Page -->
+        <div id="scanPage" class="page">
+            <div class="container">
+                <a href="#" class="back-btn" id="scanBack">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+                <div class="page-header">
+                    <h1>Scan ICP dApps</h1>
+                    <p>Analyze the security of any Internet Computer Protocol dApp for vulnerabilities and threats</p>
+                </div>
+                
+                <div class="scan-container">
+                    <div class="scan-header">
+                        <h2>Advanced Security Scanner</h2>
+                        <p>Enter the Canister ID or URL of an ICP dApp to perform a comprehensive security scan. Our AI-powered system will analyze the application for vulnerabilities and provide actionable recommendations.</p>
+                    </div>
+                    
+                    <div class="scan-form">
+                        <input type="text" id="dappInput" placeholder="Enter dApp Canister ID or URL (e.g. rrkah-fqaaa-aaaaa-aaaaq-cai)" value="rrkah-fqaaa-aaaaa-aaaaq-cai">
+                        <button class="scan-btn" id="scanBtn">
+                            <i class="fas fa-search"></i> Scan Now
+                        </button>
+                    </div>
+                    
+                    <div id="scanProgress" class="scanning-animation" style="display: none;"></div>
+                    
+                    <div class="progress-container" id="progressBar" style="display: none;">
+                        <div class="progress-bar" id="progressFill"></div>
+                    </div>
+                    
+                    <div class="progress-stages" id="progressStages" style="display: none;">
+                        <span>Connecting</span>
+                        <span>Code Analysis</span>
+                        <span>Threat Detection</span>
+                        <span>Prediction</span>
+                        <span>Finalizing</span>
+                    </div>
+                    
+                    <div class="scan-results" id="scanResults">
+                        <div class="results-header">
+                            <div class="results-title">Scan Results for: <span id="scannedDapp">NNS dApp</span></div>
+                            <div class="status-badge status-vulnerable" id="statusBadge">Vulnerabilities Found</div>
+                        </div>
+                        
+                        <div class="risk-meter">
+                            <div class="risk-value risk-high" id="riskValue">High Risk</div>
+                            <div class="meter-bar">
+                                <div class="meter-pointer" id="riskPointer" style="left: 90%;"></div>
+                            </div>
+                            <div class="meter-labels">
+                                <span>Low</span>
+                                <span>Medium</span>
+                                <span>High</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="threat-list" id="threatList">
+                            <!-- Threats will be populated here -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">ChainGuard Sentinel</div>
+                    <div class="footer-info">
+                        <p>Autonomous AI defense for the decentralized future. Protecting ICP dApps from emerging threats with blockchain-powered security.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-ethereum"></i></a>
+                            <a href="#"><i class="fab fa-discord"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Blockchain Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">ICP Blockchain Docs</a></li>
+                        <li><a href="#">Smart Contract Security</a></li>
+                        <li><a href="#">Decentralized AI Research</a></li>
+                        <li><a href="#">dApp Security Standards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Developers</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">API Documentation</a></li>
+                        <li><a href="#">Integration Guide</a></li>
+                        <li><a href="#">GitHub Repository</a></li>
+                        <li><a href="#">Security Audits</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> security@chainguard.icp</li>
+                        <li><i class="fab fa-telegram-plane"></i> t.me/chainguard_blockchain</li>
+                        <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Blockchain Hub, Bangalore, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 ChainGuard Sentinel. 
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+            <div class="chatbot-tag">AI Assistant</div>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chat-header">
+                <h3><i class="fas fa-shield-alt"></i> ChainGuard AI Assistant</h3>
+                <button class="chat-close" id="chatClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hello! I'm the ChainGuard AI assistant. How can I help you with blockchain security today?
+                        <div class="suggestion" data-message="Tell me about ChainGuard Sentinel">
+                            <i class="fas fa-lightbulb"></i> Tell me about ChainGuard Sentinel
+                        </div>
+                        <div class="suggestion" data-message="How does blockchain improve security?">
+                            <i class="fas fa-lightbulb"></i> How does blockchain improve security?
+                        </div>
+                        <div class="suggestion" data-message="What threats can you detect?">
+                            <i class="fas fa-lightbulb"></i> What threats can you detect?
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Ask about blockchain security...">
+                <button id="sendMessage">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="typing-indicator" id="typingIndicator">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Remove all inline <script> and use external JS -->
+    <script src="script.js"></script>
+</body>
+</html>
